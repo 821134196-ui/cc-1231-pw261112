@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inspection-rule-calculator"
+version = "1.0.0"
+description = "Versioned inspection-rule diff, affected-resource calculator and incremental/full re-verification checker"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Pointwise Delivery" }]
+dependencies = []
+
+[project.scripts]
+inspection-rules = "inspection_rules.cli:main"
+
+[tool.setuptools]
+packages = ["inspection_rules"]
